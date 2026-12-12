@@ -10,7 +10,6 @@ function is used to display output to the console. You can use it to display tex
 
 
 You can also use **f-strings** (formatted string literals) for more readable code:
-`python
 (f"Hello, {name}! You are {age} years old.")
 
 
