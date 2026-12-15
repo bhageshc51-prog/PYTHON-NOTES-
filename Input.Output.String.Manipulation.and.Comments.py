@@ -15,7 +15,7 @@ You can also use **f-strings** (formatted string literals) for more readable cod
 
 Strings are sequences of characters. Python provides many useful methods to manipulate strings.
 
-.1 Common String Oper
+.1 Common String O
 
  Joining two or more strings together using the `+` operator.
 
