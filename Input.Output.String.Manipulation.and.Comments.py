@@ -1,6 +1,6 @@
 we use the `input()` function to take input from the user. The data entered by the user is always received as a string, so if you want to use it as a different data type (e.g., integer or float), you'll need to convert it using type conversion functions like `int()` or `float()`.
 
-age = int(input("Enter your age: "))  # Convert input to integer
+age = int(input("Enter your age: "))  
 
 
 function is used to display output to the console. You can use it to display text, variables, or results of expressions.
