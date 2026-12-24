@@ -4,7 +4,7 @@ A detailed introduction to essential Python programming concepts, including user
 
 ## 📚 Topics Covered
 
-1. User Input – `input()`
+
 2. Output – `print()`
 3. Type Conversion
 4. Strings in Python
