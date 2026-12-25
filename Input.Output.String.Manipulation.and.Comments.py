@@ -2,8 +2,6 @@
 
 A detailed introduction to essential Python programming concepts, including user input, output functions, type conversion, string operations, string methods, indexing, slicing, comments, and escape sequences.
 
-## 📚 Topics Covered
-
 
 2. Output – `print()`
 3. Type Conversion
